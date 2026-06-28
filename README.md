@@ -83,6 +83,6 @@ and feedback generation — powered by Anthropic's Claude.
 
 `AI` `CUDA` `open to internships` `lateral entry B.Tech 2026`
 
-**[Portfolio](https://errituraj.netlify.app) · [X/Twitter](https://x.com/Rajritu2071) · [LinkedIn](https://linkedin.com/in/rajritu2071)**
+**[Portfolio](https://errituraj.netlify.app) ·  [LinkedIn](https://linkedin.com/in/rajritu2071) · [X/Twitter](https://x.com/Rajritu2071)**
 
 </div>
