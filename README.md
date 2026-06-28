@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Raj (Ritu raj) 👋
+# Hey, I'm Raj (Ritu Raj) 👋
 
 **AI/ML Engineer · CUDA Systems · Building things that actually work**
 
