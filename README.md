@@ -4,10 +4,9 @@
 
 **AI/ML Engineer · CUDA Systems · Building things that actually work**
 
-[![X](https://img.shields.io/badge/X-@Rajritu2071-000000?style=flat&logo=x&logoColor=white)](https://x.com/Rajritu2071)
-[![Portfolio](https://img.shields.io/badge/Portfolio-errituraj.netlify.app-6366f1?style=flat&logo=netlify&logoColor=white)](https://errituraj.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rajritu2071-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajritu2071)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-errituraj.netlify.app-6366f1?style=flat&logo=netlify&logoColor=white)](https://errituraj.netlify.app)
+[![X](https://img.shields.io/badge/X-@Rajritu2071-000000?style=flat&logo=x&logoColor=white)](https://x.com/Rajritu2071)
 </div>
 
 ---
