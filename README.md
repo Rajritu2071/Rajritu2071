@@ -6,7 +6,7 @@
 
 [![X](https://img.shields.io/badge/X-@Rajritu2071-000000?style=flat&logo=x&logoColor=white)](https://x.com/Rajritu2071)
 [![Portfolio](https://img.shields.io/badge/Portfolio-errituraj.netlify.app-6366f1?style=flat&logo=netlify&logoColor=white)](https://errituraj.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rituraj2071-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rituraj2071)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rajritu2071-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajritu2071)
 
 </div>
 
@@ -19,9 +19,9 @@ Currently optimizing CUDA kernels for NVIDIA RTX 5000 series and building AI-pow
 raj = {
     "focus"    : ["AI/ML", "CUDA optimization", "Systems engineering"],
     "stack"    : ["Python", "C++", "CUDA", "React Native", "TypeScript"],
-    "studying" : "B.Tech CSE (Lateral Entry) — 2025–28",
+    "studying" : "B.Tech CSE (Lateral Entry) — 2026–29",
     "building" : "InterviewAI · CUDA perf tools · AI Smart Grid",
-    "location" : "Patna, Bihar → everywhere",
+    "location" : "Jaipur, Rajasthan",
 }
 ```
 
@@ -82,8 +82,8 @@ and feedback generation — powered by Anthropic's Claude.
 
 <div align="center">
 
-`AI` `CUDA` `open to internships` `lateral entry B.Tech 2025`
+`AI` `CUDA` `open to internships` `lateral entry B.Tech 2026`
 
-**[Portfolio](https://errituraj.netlify.app) · [X/Twitter](https://x.com/Rajritu2071) · [LinkedIn](https://linkedin.com/in/rituraj2071)**
+**[Portfolio](https://errituraj.netlify.app) · [X/Twitter](https://x.com/Rajritu2071) · [LinkedIn](https://linkedin.com/in/rajritu2071)**
 
 </div>
